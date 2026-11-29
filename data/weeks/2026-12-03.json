@@ -42,6 +42,27 @@
       "site": "lunduniversity.lu.se",
       "og_title": "AI support in breast cancer screening: Fewer missed cancer cases",
       "og_image": ""
+    },
+    {
+      "key": "reichman-kai-student-anxiety",
+      "added": "2026-11-29",
+      "tag": "Mental health",
+      "theme": "mental-health-chatbot",
+      "institution": "Reichman University (Baruch Ivcher School of Psychology), randomized trial of the Kai.ai conversational AI platform for students",
+      "teaser": "An AI companion eases students' anxiety in a large Israeli trial",
+      "headline": "In a randomized trial of about 1,000 Israeli students, an AI support platform eased anxiety and depression",
+      "why": "Three-arm randomized clinical trial in Israel, JAMA Network Open (Kai.ai collaboration)",
+      "bullet": "58% with clinical anxiety reached the healthy range, with an AI support app",
+      "texts": [
+        "About 1,000 Israeli university students with anxiety or depression were randomly assigned to an AI support platform called Kai, in-person group therapy, or a waiting list, during a period of prolonged security tension.\n\nOver three months, the AI reduced anxiety and depression compared with the waiting list. About 58% of those who started with clinical anxiety moved into the healthy range.\n\n#AIforGood",
+        "Therapy is invaluable, but it happens in scheduled sessions, and anxiety does not keep office hours. Reichman University tested an AI platform students could message any time, built on approaches like CBT, with a human team on call for emergencies.\n\nIn the randomized trial, 61% kept using it through the full three months, and symptoms of anxiety and depression eased.\n\n#AIforGood",
+        "Can an app help a stressed student between therapy sessions? A Reichman University trial with about 1,000 students in Israel put it to the test.\n\nCompared with a waiting list, the AI platform eased anxiety and depression. The researchers stress it is not a substitute for human treatment, especially for complex conditions like PTSD.\n\n#AIforGood"
+      ],
+      "source": "https://www.eurekalert.org/news-releases/1128633",
+      "source_name": "Reichman University via EurekAlert, May 18, 2026",
+      "site": "eurekalert.org",
+      "og_title": "Therapy at your fingertips: new Reichman University study led by Prof. Anat Shoshani of the Baruch Ivcher School of Psychology finds AI could transform mental health care",
+      "og_image": ""
     }
   ],
   "intro": {
