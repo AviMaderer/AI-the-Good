@@ -105,37 +105,19 @@ footer{display:grid;gap:10px;color:var(--muted);font-size:15px}
 footer a{color:var(--ink)}
 </style></head>
 <body><div class="wrap">
-<p class="preview-note">Preview: not released yet. Only people with this link can see it. Choose or edit the intro, then press Commit to release it.</p>
 
-<section class="panel" id="panel" aria-labelledby="panel-h" hidden>
-  <h2 id="panel-h">Your intro</h2>
-  <div class="grp" id="tok">
-    <p class="msg" id="tok-msg" aria-live="polite"></p>
-    <label class="flabel" for="tok-in">GitHub token</label>
-    <input class="field" id="tok-in" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…">
-    <button type="button" class="btn primary" id="tok-save">Paste token</button>
-  </div>
-  <div class="grp" id="edit">
-    <div class="nav">
-      <button type="button" class="btn" id="prev" aria-label="Previous option">&#8249; Previous</button>
-      <span class="pos" id="pos" aria-live="polite"></span>
-      <button type="button" class="btn" id="next" aria-label="Next option">Next &#8250;</button>
-    </div>
-    <label class="flabel" for="in-h"><span>Headline</span><span>saved in capitals</span></label>
-    <input class="field" id="in-h" type="text" autocomplete="off">
-    <label class="flabel" for="in-t"><span>Text</span><span id="count"></span></label>
-    <textarea class="field" id="in-t" rows="8" spellcheck="true"></textarea>
-    <div class="flabel"><label for="proposed">Roundup post</label><button type="button" class="tool" id="next-line">&#8635; Another line</button></div>
-    <textarea class="field" id="proposed" rows="10" readonly></textarea>
-    <button type="button" class="btn primary" id="commit">Commit intro and release</button>
-    <p class="msg" id="msg" aria-live="polite"></p>
-    <button type="button" class="linkbtn" id="forget">Forget token on this device</button>
-  </div>
-  <div class="grp" id="done">
-    <p class="msg ok">Committed. GitHub is rebuilding the site now; the edition goes live in a few minutes.</p>
-    <a class="linkbtn" id="commit-link" target="_blank" rel="noopener" hidden>View the commit on GitHub</a>
-    <label class="flabel" for="post">Roundup post for Facebook and LinkedIn</label>
-    <textarea class="field" id="post" rows="9" readonly></textarea>
+
+<section class="panel" id="roundup" aria-labelledby="roundup-h" hidden>
+  <h2 id="roundup-h">Roundup post</h2>
+  <div class="grp">
+    <label class="flabel" for="post">For Facebook and LinkedIn</label>
+    <textarea class="field" id="post" rows="9" readonly>HELP THAT FINDS PEOPLE
+
+Purpose often starts with noticing who needs help. The stories below show AI doing that noticing so people can act. In Togo, machine learning helped the government find 138,500 of its most vulnerable people and send them emergency cash. In Sweden, AI-supported screening found 29% more breast cancers. In Israel, an AI support app eased anxiety and depression for students. In each case, AI widened the reach of people already trying to help.
+
+See the full stories and sources here:
+https://avimaderer.github.io/AI-the-Good/2026-12-03/
+</textarea>
     <div class="actions">
       <button type="button" class="btn primary" id="copy-post">Copy post</button>
       <a class="btn" id="card-dl" href="card.png" download="ai-the-good-2026-12-03.png">Download card.png</a>
@@ -150,13 +132,13 @@ footer a{color:var(--ink)}
   <p class="date">3 December 2026 · 3 stories</p>
   
 </header>
-<section class="intro" aria-label="Intro"><p class="intro-k">Draft intro: not committed yet</p><h2 class="intro-h" id="intro-h">HELP THAT FINDS PEOPLE</h2><div class="intro-t" id="intro-t"><p>Purpose often starts with noticing who needs help. The stories below show AI doing that noticing so people can act. In Togo, machine learning helped the government find 138,500 of its most vulnerable people and send them emergency cash. In Sweden, AI-supported screening found 29% more breast cancers. In Israel, an AI support app eased anxiety and depression for students. In each case, AI widened the reach of people already trying to help.</p></div></section>
+<section class="intro" aria-label="Intro"><h2 class="intro-h" id="intro-h">HELP THAT FINDS PEOPLE</h2><div class="intro-t" id="intro-t"><p>Purpose often starts with noticing who needs help. The stories below show AI doing that noticing so people can act. In Togo, machine learning helped the government find 138,500 of its most vulnerable people and send them emergency cash. In Sweden, AI-supported screening found 29% more breast cancers. In Israel, an AI support app eased anxiety and depression for students. In each case, AI widened the reach of people already trying to help.</p></div></section>
 <details class="heads"><summary>All 3 headlines</summary><ul><li><a href="#togo-novissi-ml-cash" class="jump">Machine learning finds the families who need cash most</a></li><li><a href="#lund-masai-mammography" class="jump">AI helps catch more breast cancers and miss fewer</a></li><li><a href="#reichman-kai-student-anxiety" class="jump">An AI companion eases students&#x27; anxiety in a large Israeli trial</a></li></ul></details>
 <p class="sec">The stories</p>
 <div class="list" id="list">
 <details class="story" id="togo-novissi-ml-cash" data-key="togo-novissi-ml-cash">
   <summary>
-    <span class="top">Poverty relief<span class="badge card">On card</span></span>
+    <span class="top">Poverty relief</span>
     <h2>Machine learning helped Togo find and pay 138,500 of its most vulnerable people during a crisis</h2>
     <p class="why">J-PAL case study of a government program, with a peer-reviewed impact evaluation in the Journal of Development Economics</p>
     <span class="more-cue">Open to share &#8250;</span>
@@ -197,7 +179,7 @@ footer a{color:var(--ink)}
 </details>
 <details class="story" id="lund-masai-mammography" data-key="lund-masai-mammography">
   <summary>
-    <span class="top">Cancer screening<span class="badge card">On card</span></span>
+    <span class="top">Cancer screening</span>
     <h2>AI-supported breast screening found 29% more cancers and had fewer missed cancers in a trial of 106,000 women</h2>
     <p class="why">Randomised controlled trial of 106,000 women in Sweden, The Lancet</p>
     <span class="more-cue">Open to share &#8250;</span>
@@ -238,7 +220,7 @@ footer a{color:var(--ink)}
 </details>
 <details class="story" id="reichman-kai-student-anxiety" data-key="reichman-kai-student-anxiety">
   <summary>
-    <span class="top">Mental health<span class="badge card">On card</span></span>
+    <span class="top">Mental health</span>
     <h2>In a randomized trial of about 1,000 Israeli students, an AI support platform eased anxiety and depression</h2>
     <p class="why">Three-arm randomized clinical trial in Israel, JAMA Network Open (Kai.ai collaboration)</p>
     <span class="more-cue">Open to share &#8250;</span>
@@ -372,126 +354,18 @@ cards.forEach((card, idx) => {
     await copy(); say('Sharing works on phones. Text copied: download the image and paste the text.');
   });
 });
-const ED = {"date": "2026-12-03", "repo": "AviMaderer/AI-the-Good", "branch": "main", "url": "https://avimaderer.github.io/AI-the-Good/2026-12-03/", "options": [{"angle": "purpose", "headline": "HELP THAT FINDS PEOPLE", "text": "Purpose often starts with noticing who needs help. The stories below show AI doing that noticing so people can act. In Togo, machine learning helped the government find 138,500 of its most vulnerable people and send them emergency cash. In Sweden, AI-supported screening found 29% more breast cancers. In Israel, an AI support app eased anxiety and depression for students. In each case, AI widened the reach of people already trying to help."}, {"angle": "doom-vs-evidence", "headline": "LESS SPECULATION, MORE EVIDENCE", "text": "Much of what we hear about AI is speculation, hopeful or fearful. The three stories below come with evidence instead: a randomised trial of 106,000 women in Sweden, a randomized trial of about 1,000 students in Israel, and a government cash programme in Togo evaluated by researchers. The results: more cancers found, less anxiety, and emergency cash reaching 138,500 people who needed it."}, {"angle": "question", "headline": "WHO GETS NOTICED?", "text": "Who gets noticed when help is scarce? The poorest families in a country without up-to-date data. The cancer that standard screening might miss. The student whose anxiety does not wait for a therapy appointment. In the stories below, AI helped each of them get noticed: 138,500 people reached in Togo, 29% more cancers found in Sweden, and eased anxiety for students in Israel. Who in your world goes unnoticed?"}, {"angle": "one-liner", "headline": "THREE WAYS TO REACH PEOPLE SOONER", "text": "Three measured results: emergency cash reaching 138,500 vulnerable people in Togo, 29% more breast cancers found in Sweden, and eased anxiety for students in Israel, each with AI helping people reach people."}, {"angle": "pattern", "headline": "FINDING THE PEOPLE WHO NEED HELP", "text": "The common thread here is finding the people who need help, sooner. Machine learning helped Togo's government reach 138,500 vulnerable people with emergency cash. AI support in Swedish breast screening found 29% more cancers while cutting radiologists' reading workload by 44%. And an AI support app gave Israeli students help between therapy sessions, easing anxiety and depression."}], "lead_ins": ["This week's stories, with sources, are here:", "Read all of this week's stories here:", "See the full stories and sources here:", "The full list of this week's stories is here:", "Want the details? This week's stories are here:", "Every story, with its source, is here:", "Dig into this week's stories here:"], "lead_index": 2};
+
 (() => {
+  let token = null; try { token = localStorage.getItem('aitg-gh-token'); } catch {}
+  if (!token) return;
   const $ = id => document.getElementById(id);
-  const TOKEN_KEY = 'aitg-gh-token', DRAFT_KEY = 'aitg-draft-' + ED.date;
-  const ls = { get(k){ try { return localStorage.getItem(k); } catch { return null; } },
-               set(k, v){ try { localStorage.setItem(k, v); return true; } catch { return false; } },
-               del(k){ try { localStorage.removeItem(k); } catch {} } };
-  const opts = ED.options.map(o => ({ angle: o.angle || '', headline: o.headline, text: o.text }));
-  const leads = ED.lead_ins; let li = ED.lead_index || 0;
-  let i = 0;
-  try { const d = JSON.parse(ls.get(DRAFT_KEY) || 'null'); if (d && Number.isInteger(d.li) && d.li < leads.length) li = d.li; if (d && d.opts && d.opts.length === opts.length) { d.opts.forEach((o, n) => Object.assign(opts[n], { headline: o.headline, text: o.text })); i = Math.min(d.i || 0, opts.length - 1); } } catch {}
-  const tok = $('tok'), edit = $('edit'), done = $('done');
-  const inH = $('in-h'), inT = $('in-t'), msg = $('msg'), tokMsg = $('tok-msg');
-  const say = (el, text, kind) => { el.textContent = text; el.className = 'msg' + (kind ? ' ' + kind : ''); };
-  const words = t => (t.trim().match(/\S+/g) || []).length;
-
-  // Live preview of the intro block above the stories.
-  // The proposed roundup post: what data/social/<DATE>.txt will contain after Commit.
-  const postText = () => inH.value.trim().toUpperCase() + '\n\n' + inT.value.trim() + '\n\n' + leads[li] + '\n' + ED.url + '\n';
-  const showPost = () => { $('proposed').value = postText(); };
-  const showIntro = () => {
-    $('intro-h').textContent = inH.value.trim().toUpperCase();
-    const t = $('intro-t'); t.textContent = '';
-    inT.value.split(/\n\s*\n/).filter(p => p.trim()).forEach(p => { const e = document.createElement('p'); e.textContent = p.trim(); t.appendChild(e); });
-    showPost();
-  };
-  const draw = () => {
-    const o = opts[i];
-    $('pos').innerHTML = ''; $('pos').append('Option ' + (i + 1) + ' of ' + opts.length);
-    const b = document.createElement('b'); b.textContent = o.angle.replace(/-/g, ' '); $('pos').appendChild(b);
-    inH.value = o.headline; inT.value = o.text; count(); showIntro();
-  };
-  const count = () => { $('count').textContent = words(inT.value) + ' words'; };
-  // Typing saves the boxes into the current option; Previous/Next only switch options.
-  const save = () => ls.set(DRAFT_KEY, JSON.stringify({ i, opts, li }));
-  const keep = () => { opts[i].headline = inH.value; opts[i].text = inT.value; save(); };
-  inH.addEventListener('input', () => { keep(); showIntro(); });
-  inT.addEventListener('input', () => { keep(); count(); showIntro(); });
-  $('prev').addEventListener('click', () => { i = (i - 1 + opts.length) % opts.length; save(); draw(); });
-  $('next').addEventListener('click', () => { i = (i + 1) % opts.length; save(); draw(); });
-  $('next-line').addEventListener('click', () => { li = (li + 1) % leads.length; save(); showPost(); });
-
-  const mode = (which, note, kind) => {
-    tok.hidden = which !== 'tok'; edit.hidden = which !== 'edit'; done.hidden = which !== 'done';
-    if (which === 'tok') { say(tokMsg, note || 'Paste your GitHub token to choose and commit the intro. It is kept only in this browser.', kind); $('tok-in').value = ''; }
-  };
-
-  // ---- GitHub contents API ----
-  const API = 'https://api.github.com/repos/' + ED.repo + '/contents/data/weeks/' + ED.date + '.json';
-  const b64decode = b => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\s/g, '')), c => c.charCodeAt(0)));
-  const b64encode = s => { const u = new TextEncoder().encode(s); let bin = ''; for (let k = 0; k < u.length; k += 0x8000) bin += String.fromCharCode(...u.subarray(k, k + 0x8000)); return btoa(bin); };
-  class GHError extends Error { constructor(status, text){ super(text); this.status = status; } }
-  const gh = async (method, body) => {
-    const token = ls.get(TOKEN_KEY);
-    if (!token) throw new GHError(401, 'no token');
-    let r;
-    try {
-      r = await fetch(API + (method === 'GET' ? '?ref=' + enc(ED.branch) : ''), {
-        method, cache: 'no-store',
-        headers: { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28',
-                   ...(body ? { 'Content-Type': 'application/json' } : {}) },
-        body: body ? JSON.stringify(body) : undefined });
-    } catch { throw new GHError(0, 'network'); }
-    let j = {}; try { j = await r.json(); } catch {}
-    if (!r.ok) throw new GHError(r.status, j.message || r.statusText);
-    return j;
-  };
-  const explain = e => {
-    if (e.status === 401) { ls.del(TOKEN_KEY); return ['tok', e.message === 'no token' ? '' : 'GitHub rejected the token: it has expired or been revoked. Paste a new one.', 'err']; }
-    if (e.status === 403) return ['tok', 'GitHub refused (' + e.message + '). The token needs Contents: Read and write on ' + ED.repo + '. Paste a token that has it.', 'err'];
-    if (e.status === 404) return ['tok', 'GitHub could not find data/weeks/' + ED.date + '.json in ' + ED.repo + '. Make sure the token has access to that repository, then paste it again.', 'err'];
-    if (e.status === 0) return ['edit', 'Could not reach GitHub. Check your connection and try again.', 'err'];
-    return ['edit', 'GitHub returned an error (' + e.status + ': ' + e.message + '). Nothing was committed. Try again.', 'err'];
-  };
-  const fail = e => { const [w, text, kind] = explain(e); if (w === 'tok') mode('tok', text, kind); else say(msg, text, kind); };
-
-  $('tok-save').addEventListener('click', async () => {
-    const v = $('tok-in').value.trim();
-    if (!v) { say(tokMsg, 'Paste the token first.', 'err'); return; }
-    if (!ls.set(TOKEN_KEY, v)) { say(tokMsg, 'This browser is blocking local storage, so the token cannot be kept. Allow site data for this page and try again.', 'err'); return; }
-    say(tokMsg, 'Checking the token with GitHub…');
-    try { await gh('GET'); mode('edit'); draw(); say(msg, 'Token saved in this browser.', 'ok'); }
-    catch (e) { fail(e); }
-  });
-  $('tok-in').addEventListener('keydown', e => { if (e.key === 'Enter') $('tok-save').click(); });
-  $('forget').addEventListener('click', () => { ls.del(TOKEN_KEY); mode('tok', 'Token removed from this browser.'); });
-
-  $('commit').addEventListener('click', async () => {
-    const headline = inH.value.trim().toUpperCase(), text = inT.value.trim();
-    if (!headline || !text) { say(msg, 'The headline and the text both need something in them.', 'err'); return; }
-    const btn = $('commit'); btn.disabled = true; say(msg, 'Committing to GitHub…');
-    const final = { headline, text, angle: opts[i].angle, committed_at: new Date().toISOString() };
-    const lead = leads[li], post = postText();
-    try {
-      let res;
-      for (let attempt = 0; ; attempt++) {
-        const cur = await gh('GET');
-        const data = JSON.parse(b64decode(cur.content));
-        data.intro = data.intro || {}; data.intro.final = final; data.intro.lead_in = lead;
-        try {
-          res = await gh('PUT', { message: 'Intro ' + ED.date + ': release', branch: ED.branch, sha: cur.sha,
-                                  content: b64encode(JSON.stringify(data, null, 2) + '\n') });
-          break;
-        } catch (e) { if ((e.status === 409 || e.status === 422) && attempt === 0) continue; throw e; }
-      }
-      ls.del(DRAFT_KEY);
-      $('post').value = post;
-      const link = $('commit-link'); if (res && res.commit && res.commit.html_url) { link.href = res.commit.html_url; link.hidden = false; }
-      mode('done');
-    } catch (e) { fail(e); }
-    finally { btn.disabled = false; }
-  });
+  $('roundup').hidden = false;
   $('copy-post').addEventListener('click', async () => {
-    const t = $('post'); let ok = false;
+    const t = $('post'), msg = $('done-msg'); let ok = false;
     try { await navigator.clipboard.writeText(t.value); ok = true; } catch { t.select(); try { ok = document.execCommand('copy'); } catch {} }
-    say($('done-msg'), ok ? 'Post copied. Paste it into Facebook or LinkedIn with the card.' : 'Select the text and copy it.', ok ? 'ok' : 'err');
+    msg.textContent = ok ? 'Post copied. Paste it into Facebook or LinkedIn with the card.' : 'Select the text and copy it.';
+    msg.className = 'msg ' + (ok ? 'ok' : 'err');
   });
-
-  $('panel').hidden = false;
-  if (ls.get(TOKEN_KEY)) { mode('edit'); draw(); } else { mode('tok'); showIntro(); draw(); }
 })();
 </script>
 </body></html>

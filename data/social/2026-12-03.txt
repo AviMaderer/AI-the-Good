@@ -1,0 +1,6 @@
+HELP THAT FINDS PEOPLE
+
+Purpose often starts with noticing who needs help. The stories below show AI doing that noticing so people can act. In Togo, machine learning helped the government find 138,500 of its most vulnerable people and send them emergency cash. In Sweden, AI-supported screening found 29% more breast cancers. In Israel, an AI support app eased anxiety and depression for students. In each case, AI widened the reach of people already trying to help.
+
+See the full stories and sources here:
+https://avimaderer.github.io/AI-the-Good/2026-12-03/
