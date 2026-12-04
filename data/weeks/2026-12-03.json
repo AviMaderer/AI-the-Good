@@ -96,6 +96,12 @@
         "text": "The common thread here is finding the people who need help, sooner. Machine learning helped Togo's government reach 138,500 vulnerable people with emergency cash. AI support in Swedish breast screening found 29% more cancers while cutting radiologists' reading workload by 44%. And an AI support app gave Israeli students help between therapy sessions, easing anxiety and depression."
       }
     ],
-    "final": null
+    "final": {
+      "headline": "HELP THAT FINDS PEOPLE",
+      "text": "Purpose often starts with noticing who needs help. The stories below show AI doing that noticing so people can act. In Togo, machine learning helped the government find 138,500 of its most vulnerable people and send them emergency cash. In Sweden, AI-supported screening found 29% more breast cancers. In Israel, an AI support app eased anxiety and depression for students. In each case, AI widened the reach of people already trying to help.",
+      "angle": "purpose",
+      "committed_at": "2026-12-04T05:26:40.706Z"
+    },
+    "lead_in": "See the full stories and sources here:"
   }
 }
