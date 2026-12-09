@@ -1,5 +1,4 @@
 date,title_or_url,reason
-2026-11-24,India national AI TB programme 27% decline in adverse outcomes (PIB Feb 2026),Government claim without evaluation; older than 6 months
 2026-11-25,Emory Winship human-AI clinical trial prescreening RCT (Nature Communications 2026),Screening accuracy on retrospective records (76% vs 71%); no enrollment outcome
 2026-11-25,Kenya primary care LLM decision support cluster RCT (Nature Medicine Jun 2026),Null primary outcome (14-day treatment failure)
 2026-11-25,Dubai Health Little Falcon rapid genome sequencing,Not clearly an AI application; sequencing program
@@ -17,3 +16,7 @@ date,title_or_url,reason
 2026-12-08,Times of India: AI analysis of wildlife-conflict causes and Pune leopard mapping (Dec 2026),Analysis only; no deployed outcome
 2026-12-08,Warmun WA flood early warning system (Wisevoter Dec 7 2026),Installation news; AI role unclear; no outcome
 2026-12-08,Samsara AI dashcam fleet crash reduction (vendor report),Vendor-only analysis
+2026-12-09,AI-assisted spirometry interpretation in COPD (Patient Care Online interview Dec 2026),Clinician diagnostic accuracy only; interview coverage; no patient outcome
+2026-12-09,Penn State study on AI willingness vs confidence (Health Data Management Dec 2026),Survey; no outcomes measured
+2026-12-09,Anthropic Claude Code social science researcher RCT (explainx.ai blog Dec 2026),Not a social-good outcome; blog coverage; vendor study
+2026-12-09,Croatia ChatGPT-4o plain-language Cochrane summaries RCT (abstract),Null on all outcomes
