@@ -1,8 +1,4 @@
 date,title_or_url,reason
-2026-12-08,J-PAL blog: guiding college students' AI use improves learning in Chile (IZA DP 18513; blog Jun 18 2026),Working paper only; university unnamed; sample size not reported
-2026-12-08,Times of India: AI analysis of wildlife-conflict causes and Pune leopard mapping (Dec 2026),Analysis only; no deployed outcome
-2026-12-08,Warmun WA flood early warning system (Wisevoter Dec 7 2026),Installation news; AI role unclear; no outcome
-2026-12-08,Samsara AI dashcam fleet crash reduction (vendor report),Vendor-only analysis
 2026-12-09,AI-assisted spirometry interpretation in COPD (Patient Care Online interview Dec 2026),Clinician diagnostic accuracy only; interview coverage; no patient outcome
 2026-12-09,Penn State study on AI willingness vs confidence (Health Data Management Dec 2026),Survey; no outcomes measured
 2026-12-09,Anthropic Claude Code social science researcher RCT (explainx.ai blog Dec 2026),Not a social-good outcome; blog coverage; vendor study
@@ -40,3 +36,5 @@ date,title_or_url,reason
 2026-12-21,Oseltamivir and mortality in critically ill flu patients (MLQ.ai Dec 2026),Not an AI intervention
 2026-12-22,WA Police AI flagging dangers at Scarborough Beach (Dec 2026),Deployment news; no outcome evaluation
 2026-12-22,Burn AI models review (Bioengineer.org Dec 2026),Review; few deployed; no outcomes
+2026-12-23,AI solution for blind people (Yahoo Finance Dec 2026),Product coverage; no evaluation
+2026-12-23,Nigeria digital skills workforce piece (Dec 2026),Opinion; no AI outcome
