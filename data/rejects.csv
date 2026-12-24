@@ -1,8 +1,4 @@
 date,title_or_url,reason
-2026-12-09,AI-assisted spirometry interpretation in COPD (Patient Care Online interview Dec 2026),Clinician diagnostic accuracy only; interview coverage; no patient outcome
-2026-12-09,Penn State study on AI willingness vs confidence (Health Data Management Dec 2026),Survey; no outcomes measured
-2026-12-09,Anthropic Claude Code social science researcher RCT (explainx.ai blog Dec 2026),Not a social-good outcome; blog coverage; vendor study
-2026-12-09,Croatia ChatGPT-4o plain-language Cochrane summaries RCT (abstract),Null on all outcomes
 2026-12-10,ICTworks: Ambitious AI in education can beat phone tutoring (Dec 2026),Commentary summarising other trials; no new evaluation
 2026-12-10,Google Research: flood forecasting pilot with the WMO (blog Dec 2026),Vendor blog; forecast pilot without measured community outcomes
 2026-12-10,Drexel AI extraction of clinical-note data for research (Dec 2026),Research-methods study; observational; no outcome for people
@@ -38,3 +34,6 @@ date,title_or_url,reason
 2026-12-22,Burn AI models review (Bioengineer.org Dec 2026),Review; few deployed; no outcomes
 2026-12-23,AI solution for blind people (Yahoo Finance Dec 2026),Product coverage; no evaluation
 2026-12-23,Nigeria digital skills workforce piece (Dec 2026),Opinion; no AI outcome
+2026-12-24,CHAI computational histology AI biomarker validation in SWOG S1602 (Dec 2026),Retrospective biomarker validation; no deployment outcome
+2026-12-24,Chunghwa Telecom AI conservation efforts in Taiwan (Taiwan News Dec 22 2026),Company PR; no evaluation
+2026-12-24,Study urging AI to save water on Omani farms (Vertical Farm Daily Dec 2026),Recommendation; no outcome
