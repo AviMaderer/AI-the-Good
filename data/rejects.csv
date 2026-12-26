@@ -1,7 +1,4 @@
 date,title_or_url,reason
-2026-12-11,Reasoning LLM for rare-disease diagnosis randomized AI physician assistance trial (Nature Medicine Dec 2026),Paywalled; physician diagnostic accuracy on cases; no patient outcome verifiable
-2026-12-11,HEDGE-M3T AI slide model in TAILORx (SABCS 2026; AACR release),Retrospective prediction on stored samples; no deployment outcome
-2026-12-11,Dak Lak village poor-household reduction (Vietnam news Dec 2026),Not an AI intervention
 2026-12-12,Ataraxis Breast CTX AI model in TAILORx (AACR release Dec 9 2026; SABCS),Retrospective prediction on archived samples; funded by vendor; no deployment outcome
 2026-12-12,Google DeepMind field results from 16 climate and nature AI teams (Dec 2026),Vendor account; no trial designs or comparison groups
 2026-12-12,SnE AI farming platform Vietnam field trial (ACROFAN Dec 2026),Company claim; no independent evaluation
@@ -36,3 +33,5 @@ date,title_or_url,reason
 2026-12-25,Personalized AI speeches reduce pessimism RCT (JMIR AI 2026;5:e57317; EurekAlert Dec 23 2026),Preliminary lab study; temporary state-level mood in general population; company tie (Rewire Neurotechnologies)
 2026-12-25,AI-assisted colonoscopy adenoma detection meta-analysis (News-Medical Dec 23 2026),Pooled analysis; no single deployed outcome
 2026-12-25,ScribeMe founder profile (Forbes Middle East Dec 2026),Company profile; no evaluation
+2026-12-26,Review finds no transfer from AI patient simulations to clinics (Bioengineer.org Dec 2026),Review; negative finding
+2026-12-26,Adaptive generative AI hints in middle-school science game (Education and Information Technologies; Filament Games roundup Dec 2026),Secondary roundup; small learning study; primary not verified
