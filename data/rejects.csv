@@ -1,6 +1,4 @@
 date,title_or_url,reason
-2026-12-15,Hyderabad startup street-level flood forecasting system (The Hindu Dec 2026),Product launch; no outcome evaluation
-2026-12-15,World Bank Edo State Nigeria Copilot tutoring RCT (Policy Research WP 11125),Working paper; older than 12 months; already widely covered
 2026-12-16,AI biomarker predicting datopotamab deruxtecan benefit in lung cancer (Oncodaily Dec 2026),Retrospective biomarker analysis; no deployment outcome
 2026-12-16,AI strawberry yield forecasts (Growing Produce Dec 2026),Forecast research; no farmer outcome
 2026-12-16,Review of youth mental health platforms (Bioengineer.org Dec 2026),Review; benefits uncertain
@@ -32,3 +30,6 @@ date,title_or_url,reason
 2026-12-29,Bitcoin-crime AI caught fewer suspicious addresses after testing (Dec 2026),Negative evaluation; not social-good outcome
 2026-12-29,Review finds medical AI agent studies rarely track patient outcomes (Bioengineer.org Dec 2026),Review
 2026-12-29,UCL radiologist AI-assistance accuracy study (11 radiologists; Dec 2026),Reader accuracy only; small; no patient outcome
+2026-12-30,AI-enabled remote patient monitoring (iCARE) and readmissions (Int J Med Inform 2026;222:106728; PMID 42800403),Small retrospective DiD (500 patients); unclear programme; quality concerns in abstract; publisher page blocked
+2026-12-30,STAT year-end roundup of 2026 health AI research (Dec 29 2026),Paywalled (STAT+); study list not readable
+2026-12-30,AI-ECG clinical utility review (Preprints.org Dec 28 2026),Preprint review
